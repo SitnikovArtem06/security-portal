@@ -1,0 +1,11 @@
+[
+  { "code": "employees_count", "name": { "ru": "Количество сотрудников", "en": "Employees" }, "unit": "Count", "weight": 0 },
+  { "code": "antivirus_coverage", "name": { "ru": "Покрытие антивирусом", "en": "Antivirus coverage" }, "unit": "Percent", "weight": 3 },
+  { "code": "edr_coverage", "name": { "ru": "Покрытие EDR", "en": "EDR coverage" }, "unit": "Percent", "weight": 3 },
+  { "code": "has_soc", "name": { "ru": "Наличие SOC", "en": "SOC in place" }, "unit": "Boolean", "weight": 2 },
+  { "code": "has_security_policies", "name": { "ru": "Наличие политик ИБ", "en": "Security policies" }, "unit": "Boolean", "weight": 2 },
+  { "code": "backup_coverage", "name": { "ru": "Покрытие резервным копированием", "en": "Backup coverage" }, "unit": "Percent", "weight": 2 },
+  { "code": "mfa_coverage", "name": { "ru": "Покрытие MFA", "en": "MFA coverage" }, "unit": "Percent", "weight": 2 },
+  { "code": "training_coverage", "name": { "ru": "Обучение сотрудников ИБ", "en": "Security training coverage" }, "unit": "Percent", "weight": 1 },
+  { "code": "has_incident_plan", "name": { "ru": "План реагирования на инциденты", "en": "Incident response plan" }, "unit": "Boolean", "weight": 1 }
+]

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="unauthorized" xml:space="preserve"><value>Требуется вход в систему.</value></data>
+  <data name="forbidden" xml:space="preserve"><value>Недостаточно прав для этого действия.</value></data>
+  <data name="user_not_registered" xml:space="preserve"><value>Пользователь не зарегистрирован.</value></data>
+  <data name="role_mismatch" xml:space="preserve"><value>Роль пользователя не совпадает с токеном.</value></data>
+  <data name="organization_not_found" xml:space="preserve"><value>Организация не найдена.</value></data>
+  <data name="object_not_found" xml:space="preserve"><value>Объект защиты не найден.</value></data>
+  <data name="invalid_object" xml:space="preserve"><value>Проверьте название, тип и описание объекта.</value></data>
+  <data name="questionnaire_not_found" xml:space="preserve"><value>Опросник не найден.</value></data>
+  <data name="invalid_answers" xml:space="preserve"><value>Ответы содержат неизвестный или повторяющийся вопрос.</value></data>
+  <data name="missing_answer" xml:space="preserve"><value>Заполните все обязательные вопросы.</value></data>
+  <data name="invalid_option" xml:space="preserve"><value>Выбран неизвестный вариант ответа.</value></data>
+  <data name="invalid_answer_value" xml:space="preserve"><value>Некорректное значение ответа.</value></data>
+  <data name="invalid_locale" xml:space="preserve"><value>Доступны только языки ru и en.</value></data>
+  <data name="invalid_user_key" xml:space="preserve"><value>Неизвестный тестовый пользователь.</value></data>
+  <data name="service_not_found" xml:space="preserve"><value>Услуга не найдена.</value></data>
+  <data name="service_unavailable" xml:space="preserve"><value>Эту услугу пока нельзя заказать.</value></data>
+  <data name="assessment_required" xml:space="preserve"><value>Сначала пройдите опросник по объекту.</value></data>
+  <data name="service_already_active" xml:space="preserve"><value>На объекте уже есть незавершённая услуга этого типа.</value></data>
+  <data name="invalid_transition" xml:space="preserve"><value>Переход статуса недоступен или не выполнены его условия.</value></data>
+  <data name="service_not_editable" xml:space="preserve"><value>Сейчас услугу нельзя редактировать.</value></data>
+  <data name="invalid_comment" xml:space="preserve"><value>Введите комментарий длиной до 4000 символов.</value></data>
+  <data name="invalid_budget" xml:space="preserve"><value>Укажите неотрицательный бюджет.</value></data>
+  <data name="step_not_found" xml:space="preserve"><value>Шаг плана не найден.</value></data>
+  <data name="invalid_step_dependency" xml:space="preserve"><value>Шаг не может зависеть от себя или неизвестного шага.</value></data>
+  <data name="step_cycle" xml:space="preserve"><value>Зависимости шагов образуют цикл.</value></data>
+  <data name="invalid_step_order" xml:space="preserve"><value>Шаг должен находиться ниже шага, от которого зависит.</value></data>
+  <data name="invalid_step_cost" xml:space="preserve"><value>Стоимость шага должна быть неотрицательной.</value></data>
+  <data name="steps_not_supported" xml:space="preserve"><value>У этой услуги нет шагов плана.</value></data>
+  <data name="report_not_supported" xml:space="preserve"><value>У этой услуги нет отчёта.</value></data>
+  <data name="invalid_attachment" xml:space="preserve"><value>Допустимы файлы PDF, DOCX, XLSX или ZIP размером до 20 МБ.</value></data>
+  <data name="attachment_not_found" xml:space="preserve"><value>Файл не найден.</value></data>
+  <data name="internal_error" xml:space="preserve"><value>Внутренняя ошибка сервера.</value></data>
+</root>

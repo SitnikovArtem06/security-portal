@@ -1,0 +1,48 @@
+name: security-portal
+
+services:
+  db:
+    image: postgres:18-alpine
+    environment:
+      POSTGRES_DB: security_portal
+      POSTGRES_USER: portal
+      POSTGRES_PASSWORD: portal_dev_password
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U portal -d security_portal"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+    volumes:
+      - postgres_data:/var/lib/postgresql
+
+  api:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ConnectionStrings__Portal: Host=db;Port=5432;Database=security_portal;Username=portal;Password=portal_dev_password
+      Auth__SigningKey: SecurityPortalDevelopmentSigningKeyChangeBeforeUse
+      Catalogs__Path: /app/catalogs
+      Attachments__Path: /app/attachments
+    volumes:
+      - ./backend/SecurityPortal.Api/Catalogs:/app/catalogs:ro
+      - attachment_data:/app/attachments
+    ports:
+      - "${SECURITY_PORTAL_API_PORT:-8080}:8080"
+
+  web:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    depends_on:
+      - api
+    ports:
+      - "3000:80"
+
+volumes:
+  postgres_data:
+  attachment_data:

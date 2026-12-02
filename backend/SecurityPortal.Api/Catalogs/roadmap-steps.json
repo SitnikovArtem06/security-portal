@@ -1,0 +1,7 @@
+[
+  { "code": "inventory", "title": { "ru": "Инвентаризация активов", "en": "Asset inventory" }, "description": { "ru": "Составить список систем и ответственных.", "en": "List systems and owners." }, "measureType": "Organizational", "estimatedCost": 50000 },
+  { "code": "mfa", "title": { "ru": "Внедрение MFA", "en": "Deploy MFA" }, "description": { "ru": "Включить MFA для критичных учётных записей.", "en": "Enable MFA for critical accounts." }, "measureType": "Technical", "estimatedCost": 120000 },
+  { "code": "backup", "title": { "ru": "Резервное копирование", "en": "Backup" }, "description": { "ru": "Настроить резервное копирование важных данных.", "en": "Set up backup for important data." }, "measureType": "Technical", "estimatedCost": 90000 },
+  { "code": "policies", "title": { "ru": "Политики ИБ", "en": "Security policies" }, "description": { "ru": "Разработать и утвердить политики.", "en": "Draft and approve security policies." }, "measureType": "Legal", "estimatedCost": 40000 },
+  { "code": "training", "title": { "ru": "Обучение сотрудников", "en": "Employee training" }, "description": { "ru": "Провести обучение по ИБ.", "en": "Provide security training." }, "measureType": "Organizational", "estimatedCost": 35000 }
+]

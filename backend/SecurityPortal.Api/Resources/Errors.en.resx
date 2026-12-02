@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <data name="unauthorized" xml:space="preserve"><value>Sign in is required.</value></data>
+  <data name="forbidden" xml:space="preserve"><value>You do not have access to this action.</value></data>
+  <data name="user_not_registered" xml:space="preserve"><value>User is not registered.</value></data>
+  <data name="role_mismatch" xml:space="preserve"><value>User role does not match the token.</value></data>
+  <data name="organization_not_found" xml:space="preserve"><value>Organization was not found.</value></data>
+  <data name="object_not_found" xml:space="preserve"><value>Protected object was not found.</value></data>
+  <data name="invalid_object" xml:space="preserve"><value>Check the object name, type and description.</value></data>
+  <data name="questionnaire_not_found" xml:space="preserve"><value>Questionnaire was not found.</value></data>
+  <data name="invalid_answers" xml:space="preserve"><value>Answers contain an unknown or repeated question.</value></data>
+  <data name="missing_answer" xml:space="preserve"><value>Complete all required questions.</value></data>
+  <data name="invalid_option" xml:space="preserve"><value>An unknown answer option was selected.</value></data>
+  <data name="invalid_answer_value" xml:space="preserve"><value>Invalid answer value.</value></data>
+  <data name="invalid_locale" xml:space="preserve"><value>Only ru and en locales are supported.</value></data>
+  <data name="invalid_user_key" xml:space="preserve"><value>Unknown test user.</value></data>
+  <data name="service_not_found" xml:space="preserve"><value>Service not found.</value></data>
+  <data name="service_unavailable" xml:space="preserve"><value>This service cannot be ordered yet.</value></data>
+  <data name="assessment_required" xml:space="preserve"><value>Complete the object's questionnaire first.</value></data>
+  <data name="service_already_active" xml:space="preserve"><value>An active service of this type already exists for this object.</value></data>
+  <data name="invalid_transition" xml:space="preserve"><value>This status transition is unavailable or its conditions are not met.</value></data>
+  <data name="service_not_editable" xml:space="preserve"><value>The service cannot be edited now.</value></data>
+  <data name="invalid_comment" xml:space="preserve"><value>Enter a comment up to 4000 characters.</value></data>
+  <data name="invalid_budget" xml:space="preserve"><value>Enter a nonnegative budget.</value></data>
+  <data name="step_not_found" xml:space="preserve"><value>Plan step not found.</value></data>
+  <data name="invalid_step_dependency" xml:space="preserve"><value>A step cannot depend on itself or an unknown step.</value></data>
+  <data name="step_cycle" xml:space="preserve"><value>Step dependencies form a cycle.</value></data>
+  <data name="invalid_step_order" xml:space="preserve"><value>A step must appear after its prerequisite.</value></data>
+  <data name="invalid_step_cost" xml:space="preserve"><value>Step cost must be nonnegative.</value></data>
+  <data name="steps_not_supported" xml:space="preserve"><value>This service has no plan steps.</value></data>
+  <data name="report_not_supported" xml:space="preserve"><value>This service has no report.</value></data>
+  <data name="invalid_attachment" xml:space="preserve"><value>Use a PDF, DOCX, XLSX or ZIP file up to 20 MB.</value></data>
+  <data name="attachment_not_found" xml:space="preserve"><value>File not found.</value></data>
+  <data name="internal_error" xml:space="preserve"><value>Internal server error.</value></data>
+</root>

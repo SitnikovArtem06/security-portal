@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/backend/">
+    <Project Path="backend/SecurityPortal.Api/SecurityPortal.Api.csproj" />
+    <Project Path="backend/SecurityPortal.Application/SecurityPortal.Application.csproj" />
+    <Project Path="backend/SecurityPortal.Domain/SecurityPortal.Domain.csproj" />
+    <Project Path="backend/SecurityPortal.Infrastructure/SecurityPortal.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="backend/SecurityPortal.Application.Tests/SecurityPortal.Application.Tests.csproj" />
+  </Folder>
+</Solution>

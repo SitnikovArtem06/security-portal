@@ -1,0 +1,83 @@
+{
+  "code": "infrastructure",
+  "title": { "ru": "Инфраструктура", "en": "Infrastructure" },
+  "questions": [
+    {
+      "code": "employees_count", "text": { "ru": "Сколько сотрудников в организации?", "en": "How many employees are in the organization?" },
+      "type": "Number", "isRequired": true, "baseValueCode": "employees_count", "options": []
+    },
+    {
+      "code": "antivirus_coverage", "text": { "ru": "Какая доля рабочих станций защищена антивирусом?", "en": "What share of workstations has antivirus?" },
+      "type": "SingleChoice", "isRequired": true, "baseValueCode": "antivirus_coverage",
+      "options": [
+        { "code": "none", "text": { "ru": "Нет", "en": "None" }, "value": 0 },
+        { "code": "half", "text": { "ru": "Около половины", "en": "About half" }, "value": 50 },
+        { "code": "all", "text": { "ru": "Все", "en": "All" }, "value": 100 }
+      ]
+    },
+    {
+      "code": "edr_coverage", "text": { "ru": "Какая доля рабочих станций защищена EDR?", "en": "What share of workstations has EDR?" },
+      "type": "SingleChoice", "isRequired": true, "baseValueCode": "edr_coverage",
+      "options": [
+        { "code": "none", "text": { "ru": "Нет", "en": "None" }, "value": 0 },
+        { "code": "half", "text": { "ru": "Около половины", "en": "About half" }, "value": 50 },
+        { "code": "all", "text": { "ru": "Все", "en": "All" }, "value": 100 }
+      ]
+    },
+    {
+      "code": "has_soc", "text": { "ru": "Есть ли действующий SOC?", "en": "Is a SOC in place?" },
+      "type": "SingleChoice", "isRequired": true, "baseValueCode": "has_soc",
+      "options": [
+        { "code": "no", "text": { "ru": "Нет", "en": "No" }, "value": 0 },
+        { "code": "yes", "text": { "ru": "Да", "en": "Yes" }, "value": 1 }
+      ]
+    },
+    {
+      "code": "has_security_policies", "text": { "ru": "Утверждены ли политики ИБ?", "en": "Are security policies approved?" },
+      "type": "SingleChoice", "isRequired": true, "baseValueCode": "has_security_policies",
+      "options": [
+        { "code": "no", "text": { "ru": "Нет", "en": "No" }, "value": 0 },
+        { "code": "yes", "text": { "ru": "Да", "en": "Yes" }, "value": 1 }
+      ]
+    },
+    {
+      "code": "backup_coverage", "text": { "ru": "Какая доля важных данных резервируется?", "en": "What share of important data is backed up?" },
+      "type": "SingleChoice", "isRequired": true, "baseValueCode": "backup_coverage",
+      "options": [
+        { "code": "none", "text": { "ru": "Нет", "en": "None" }, "value": 0 },
+        { "code": "half", "text": { "ru": "Около половины", "en": "About half" }, "value": 50 },
+        { "code": "all", "text": { "ru": "Все", "en": "All" }, "value": 100 }
+      ]
+    },
+    {
+      "code": "mfa_coverage", "text": { "ru": "Какая доля учётных записей использует MFA?", "en": "What share of accounts uses MFA?" },
+      "type": "SingleChoice", "isRequired": true, "baseValueCode": "mfa_coverage",
+      "options": [
+        { "code": "none", "text": { "ru": "Нет", "en": "None" }, "value": 0 },
+        { "code": "half", "text": { "ru": "Около половины", "en": "About half" }, "value": 50 },
+        { "code": "all", "text": { "ru": "Все", "en": "All" }, "value": 100 }
+      ]
+    },
+    {
+      "code": "training_coverage", "text": { "ru": "Какие форматы обучения ИБ пройдены сотрудниками?", "en": "Which security training formats have employees completed?" },
+      "type": "MultipleChoice", "isRequired": true, "baseValueCode": "training_coverage",
+      "options": [
+        { "code": "intro", "text": { "ru": "Вводный инструктаж", "en": "Introductory training" }, "value": 50 },
+        { "code": "annual", "text": { "ru": "Ежегодное обучение", "en": "Annual training" }, "value": 50 },
+        { "code": "practice", "text": { "ru": "Практические упражнения", "en": "Practical exercises" }, "value": 50 }
+      ]
+    },
+    {
+      "code": "has_incident_plan", "text": { "ru": "Есть ли план реагирования на инциденты?", "en": "Is there an incident response plan?" },
+      "type": "SingleChoice", "isRequired": true, "baseValueCode": "has_incident_plan",
+      "options": [
+        { "code": "no", "text": { "ru": "Нет", "en": "No" }, "value": 0 },
+        { "code": "yes", "text": { "ru": "Да", "en": "Yes" }, "value": 1 }
+      ]
+    },
+    {
+      "code": "notes", "text": { "ru": "Комментарий к инфраструктуре", "en": "Infrastructure notes" },
+      "type": "Text", "isRequired": false, "baseValueCode": null, "options": []
+    }
+  ]
+}
